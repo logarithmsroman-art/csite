@@ -1,0 +1,227 @@
+.adminContainer {
+  display: flex;
+  min-height: 100vh;
+  background: #050505;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+.sidebar {
+  width: 300px;
+  background: #0a0a0a;
+  border-right: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 50px;
+  max-width: 1200px;
+  overflow-y: auto;
+}
+
+.navItem {
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a0a0a0;
+}
+
+.navItem:hover, .navItemActive {
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+}
+
+.deleteHover:hover {
+  color: #ff4747 !important;
+  transform: scale(1.1);
+}
+
+.navItemActive {
+  background: rgba(212, 175, 55, 0.1);
+  color: #d4af37;
+}
+
+/* Chat Area */
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 200px);
+  background: #111;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.05);
+  overflow: hidden;
+}
+
+.chatHeader {
+  padding: 20px 30px;
+  background: #151515;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.messages {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.message {
+  max-width: 80%;
+  padding: 15px 20px;
+  border-radius: 18px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.them {
+  align-self: flex-start;
+  background: #202020;
+  color: #fff;
+  border-bottom-left-radius: 4px;
+}
+
+.me {
+  align-self: flex-end;
+  background: #d4af37;
+  color: #000;
+  border-bottom-right-radius: 4px;
+  font-weight: 500;
+}
+
+.chatInputArea {
+  padding: 20px 30px;
+  background: #151515;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  gap: 15px;
+}
+
+.inputField {
+  flex: 1;
+  background: #080808;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 12px 20px;
+  color: #fff;
+}
+
+.sendBtn {
+  background: #d4af37;
+  color: #000;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Service Management */
+.serviceManager {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.adminCard {
+  background: #111;
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.priceTag {
+  background: rgba(212, 175, 55, 0.1);
+  color: #d4af37;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.iconBtn {
+  padding: 8px;
+  border-radius: 8px;
+  background: #202020;
+  color: #a0a0a0;
+  transition: 0.2s;
+}
+
+.iconBtn:hover {
+  background: #303030;
+  color: #fff;
+}
+
+.deleteBtn:hover {
+  background: #ff4747;
+  color: #fff;
+}
+
+/* Modals & Forms */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modalContent {
+  background: #111;
+  padding: 30px;
+  border-radius: 16px;
+  width: 400px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  color: #a0a0a0;
+  font-size: 0.9rem;
+}
+
+.formGroup input, .formGroup textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: #080808;
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+.settingsSection {
+  background: #111;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 40px;
+}
